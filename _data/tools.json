@@ -5187,6 +5187,14 @@
     "featured": false
   },
   {
+    "name": "Rafter Calculator",
+    "url": "https://gravnest.com/tools/rafter-calculator",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Work out rafter length, angle and birdsmouth cut from span, pitch and overhang, with a worked-example guide.",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
