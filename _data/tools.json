@@ -6512,5 +6512,13 @@
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
+  },
+  {
+    "name": "Pixel to Inches Converter",
+    "url": "https://gravnest.com/tools/pixel-to-inches-converter",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Convert pixels to inches at any PPI, compare print sizes, preview cropping and export a size card in your browser.",
+    "featured": false
   }
 ]
