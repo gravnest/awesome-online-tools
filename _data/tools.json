@@ -8760,5 +8760,14 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+
+  {
+    "name": "NC Viewer",
+    "url": "https://gravnest.com/tools/nc-viewer",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Free online NC viewer to open G-code files, preview CNC toolpaths, and check machining moves in your browser.",
+    "featured": false
   }
 ]
