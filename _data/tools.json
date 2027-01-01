@@ -9001,5 +9001,13 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+  {
+    "name": "Aesthetic Bio Maker",
+    "url": "https://gravnest.com/tools/aesthetic-bio-maker",
+    "category": "Social Media Tools",
+    "pricing": "Free",
+    "description": "Create aesthetic bios with symbols and Unicode lettering, preview them for Instagram, Discord and TikTok, then copy in one click.",
+    "featured": false
   }
 ]
