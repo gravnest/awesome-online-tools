@@ -9001,5 +9001,14 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+
+  {
+    "name": "Grade Tracker",
+    "url": "https://gravnest.com/tools/grade-tracker",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "description": "Track assignment scores, calculate weighted grades and GPA goals, and work out the final exam score you need.",
+    "featured": false
   }
 ]
