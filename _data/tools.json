@@ -9001,5 +9001,15 @@
     "pricing": "Free",
     "description": "Twenty-nine free dog and cat calculators for puppy weight, feeding, age and crate size, with every formula explained and sourced.",
     "featured": false
+  },
+
+
+  {
+    "name": "VIN Barcode Generator",
+    "url": "https://gravnest.com/tools/vin-barcode-generator",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "description": "Check a VIN and create Code 39 or Code 128 barcode labels for inventory, single or batch printing.",
+    "featured": false
   }
 ]
